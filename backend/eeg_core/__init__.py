@@ -1,0 +1,1 @@
+"""Standalone EEG signal-processing package (no web dependencies)."""

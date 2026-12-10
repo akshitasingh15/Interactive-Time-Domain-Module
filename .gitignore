@@ -1,4 +1,31 @@
-node_modules
-dist
+# Python
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+**/*.local
+**/*.tsbuildinfo
+
+# Local scratch from earlier prototypes (not part of this app)
+_local_reference/
+
+# Runtime data
+eeg_sessions/
+**/eegbci_cache/
+
+# OS and editors
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
 *.log
+.env
+.env.*
